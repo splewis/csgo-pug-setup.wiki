@@ -10,6 +10,8 @@ This page is meant for commonly asked questions that **aren't** answered in the 
 
 ## How do I make the warmup period use the game's built-in warmup?
 
+## None of the players have guns after the knife round, how do I fix this?
+
 ## How do I make knife rounds taser+knife rounds?
 
 ## How do I enable/disable overtime?
