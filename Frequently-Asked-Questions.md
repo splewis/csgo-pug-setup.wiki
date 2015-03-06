@@ -6,6 +6,16 @@ This page is meant for commonly asked questions that **aren't** answered in the 
 
 ### I'm new to CS:GO servers - how do I install this?
 
+It's quite easy. Here are the steps:
+
+1. Stop your server
+1. [Download](http://www.sourcemm.net/downloads) and [install](https://wiki.alliedmods.net/Installing_metamod:source) MetaMod:Source
+1. [Download](http://www.sourcemod.net/downloads.php) and [install](https://wiki.alliedmods.net/Installing_sourcemod#Remote_Server) SourceMod
+1. [Download](https://github.com/splewis/csgo-pug-setup/releases) and [install](https://github.com/splewis/csgo-pug-setup#installation) PugSetup
+1. Start your server
+
+A note: make sure you download the metamod/sourcemod binaries for the correct OS (generally Windows or Linux). If you don't know which OS your server has, typing ``status`` in console while on the game server will generally tell you what OS is has.
+
 ### How do I change the game cvars (like roundtime)?
 
 The plugin executes a "live config" when games start. The config executed is whatever the cvar ``sm_pugsetup_live_cfg`` is set to, and by default that is ``sourcemod/pugsetup/standard.cfg``. Editing this file is the best place to change any settings.
