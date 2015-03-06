@@ -35,6 +35,12 @@ mp_overtime_startmoney 10000
 
 The maplist file used by the plugin is whatever the cvar ``sm_pugsetup_maplist`` is set to. By default, that is ``addons/sourcemod/pugsetup/configs/standard.txt``. Edit this file with a map on each line to add/remove maps.
 
+Alternative just use the ingame ``.addmap`` and ``.removemap`` commands. For example:
+```
+.addmap de_cbble
+.removemap de_dust2
+```
+
 ### How do I use workshop maps?
 
 There are 2 ways:
