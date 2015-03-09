@@ -74,7 +74,7 @@ mp_t_default_melee "weapon_taser"
 
 ### How do I enable/disable overtime?
 
-Inside your live config, which is in ``cfg/sourcemod/pugsetup/standard.cfg`` by default, change the following cvars:
+Inside your live config, which is in ``cfg/sourcemod/pugsetup/live.cfg`` by default, change the following cvars:
 ```
 mp_overtime_enable 1 // set to 0 to disable overtime
 mp_overtime_maxrounds 6  
