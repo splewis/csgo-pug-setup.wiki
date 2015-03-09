@@ -41,7 +41,7 @@ mp_overtime_startmoney 10000
 
 ### How do I change the maplist?
 
-The maplist file used by the plugin is whatever the cvar ``sm_pugsetup_maplist`` is set to. By default, that is ``addons/sourcemod/pugsetup/configs/standard.txt``. Edit this file with a map on each line to add/remove maps.
+The maplist file used by the plugin is whatever the cvar ``sm_pugsetup_maplist`` is set to. By default, that is ``addons/sourcemod/pugsetup/configs/maps.txt``. Edit this file with a map on each line to add/remove maps.
 
 Alternatively just use the ingame ``.addmap`` and ``.removemap`` commands. For example:
 ```
