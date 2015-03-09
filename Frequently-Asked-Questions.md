@@ -71,5 +71,3 @@ Add a new entry in ``addons/sourcemod/configs/pugsetup/chataliases.cfg``. For ex
 ```
 
 Alternatively, just type this ingame: ``.addalias .gaben sm_ready``
-
-### How does the rwsbalancer work?
