@@ -1,5 +1,3 @@
-**This page is a work-in-progress**
-
 # Frequently Asked Questions
 
 This page is meant for commonly asked questions that **aren't** answered in the [README](https://github.com/splewis/csgo-pug-setup/blob/master/README.md).
@@ -20,7 +18,51 @@ A note: make sure you download the metamod/sourcemod binaries for the correct OS
 
 The plugin executes a "live config" when games start. The config executed is whatever the cvar ``sm_pugsetup_live_cfg`` is set to, and by default that is ``sourcemod/pugsetup/live.cfg``. Editing this file is the best place to change any settings.
 
+Note that you can just use another config (e.g. cevo.cfg, or esl5on5.cfg), but I generally don't recommend doing this, especially if using knife rounds. The below section explains the issue.
+
+There are thousands of server cvars in CS:GO, not every config sets every single one of them - therefore you should try to set only the ones you actually need to set. Keeping your live config small is in your best interest. 
+
+Furthermore, very few cvars are changed across leagues/pug systems. Here are some common variances:
+
+- ``mp_freezetime 12`` in Europe vs ``mp_freeztime 15`` elsewhere 
+
+
+- ``mp_round_restart_delay 5`` in Europe vs ``mp_round_restart_delay 7`` elsewhere 
+
+- 
+MR6 overtime 
+```
+mp_overtime_maxrounds 6
+mp_overtime_startmoney 10000
+```
+
+vs  MR10 overtime
+
+```
+mp_overtime_maxrounds 10
+mp_overtime_startmoney 16000
+```
+
+- Valve Matchmaking timers 
+```
+mp_roundtime_defuse 2
+mp_c4timer 45
+```
+
+vs (everything else) timers
+
+```
+mp_roundtime_defuse 1.75
+mp_c4timer 35
+```
+
 ### None of the players have guns after the knife round, how do I fix this?
+
+First - realize there is a sequence of config files executed by the plugin during the warmup/live phases.
+
+After the match is setup (i.e. someone does ``.setup``), the warmup config is executed. Then, once the match is ready, the live config is executed. However, when using a knife round, a 3rd config, ``cfg/sourcemod/pugsetup/knife.cfg`` is executed afterwards. This config makes the round longer and removes money/starting pistols. Once the knife round is over, the live config is executed again to reset the cvars the knife config set.
+
+Therefore, you should make sure anything set by ``cfg/sourcemod/pugsetup/knife.cfg`` is being set back to its original value in your live config. Particularly, ``mp_maxmoney``, ``mp_ct_default_secondary``, and ``mp_t_default_secondary``.
 
 ### How do I make knife rounds taser+knife rounds?
 
