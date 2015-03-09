@@ -18,7 +18,7 @@ A note: make sure you download the metamod/sourcemod binaries for the correct OS
 
 ### How do I change the game cvars (like roundtime)?
 
-The plugin executes a "live config" when games start. The config executed is whatever the cvar ``sm_pugsetup_live_cfg`` is set to, and by default that is ``sourcemod/pugsetup/standard.cfg``. Editing this file is the best place to change any settings.
+The plugin executes a "live config" when games start. The config executed is whatever the cvar ``sm_pugsetup_live_cfg`` is set to, and by default that is ``sourcemod/pugsetup/live.cfg``. Editing this file is the best place to change any settings.
 
 ### None of the players have guns after the knife round, how do I fix this?
 
