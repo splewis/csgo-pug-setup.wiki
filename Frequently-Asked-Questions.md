@@ -17,6 +17,7 @@ A note: make sure you download the metamod/sourcemod binaries for the correct OS
 ### How can I disable sourcemod entirely from my server?
 
 If using one of the teams' servers for a league match (e.g. CEVO free, ESL tournaments) you often need to disable any 3rd party plugins on the servers. This includes sourcemod and metamod. One way of doing this is:
+
 1. Stop your server
 1. Go to the servers ``csgo`` directory
 1. Rename the ``addons`` directory something else - like ``addons_``
