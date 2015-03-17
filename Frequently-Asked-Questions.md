@@ -14,6 +14,16 @@ It's quite easy. Here are the steps:
 
 A note: make sure you download the metamod/sourcemod binaries for the correct OS (generally Windows or Linux). If you don't know which OS your server has, typing ``status`` in console while on the game server will generally tell you what OS is has.
 
+### How can I disable sourcemod entirely from my server?
+
+If using one of the teams' servers for a league match (e.g. CEVO free, ESL tournaments) you often need to disable any 3rd party plugins on the servers. This includes sourcemod and metamod. One way of doing this is:
+1. Stop your server
+1. Go to the servers ``csgo`` directory
+1. Rename the ``addons`` directory something else - like ``addons_``
+1. Start your server
+
+The server only loads 3rd party addons from directories named exactly ``addons``, so this will cause metamod and sourcemod to no load. When you're done you can do the same process and rename the folder back to ``addons`` and it will be enabled again.
+
 ### How do I change the game cvars (like roundtime)?
 
 The plugin executes a "live config" when games start. The config executed is whatever the cvar ``sm_pugsetup_live_cfg`` is set to, and by default that is ``sourcemod/pugsetup/live.cfg``. Editing this file is the best place to change any settings.
