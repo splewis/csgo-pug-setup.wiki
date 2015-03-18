@@ -67,14 +67,6 @@ mp_roundtime_defuse 1.75
 mp_c4timer 35
 ```
 
-### None of the players have guns after the knife round, how do I fix this?
-
-First - realize there is a sequence of config files executed by the plugin during the warmup/live phases.
-
-After the match is setup (i.e. someone does ``.setup``), the warmup config is executed. Then, once the match is ready, the live config is executed. However, when using a knife round, a 3rd config, ``cfg/sourcemod/pugsetup/knife.cfg`` is executed afterwards. This config makes the round longer and removes money/starting pistols. Once the knife round is over, the live config is executed again to reset the cvars the knife config set.
-
-Therefore, you should make sure anything set by ``cfg/sourcemod/pugsetup/knife.cfg`` is being set back to its original value in your live config. Particularly, ``mp_maxmoney``, ``mp_ct_default_secondary``, and ``mp_t_default_secondary``.
-
 ### How do I make knife rounds taser+knife rounds?
 
 Edit ``cfg/sourcemod/pugsetup/knife.cfg`` and uncomment the following lines (remove the //): 
