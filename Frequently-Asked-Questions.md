@@ -90,9 +90,7 @@ mp_overtime_startmoney 10000
 
 The maplist file used by the plugin is whatever the cvar ``sm_pugsetup_maplist`` is set to. By default, that is ``addons/sourcemod/pugsetup/configs/maps.txt``. Edit this file with a map on each line to add/remove maps.
 
-Alternatively just use the ingame ``.addmap`` and ``.removemap`` commands. (if you have admin permissions on the server)
-
-For example:
+Alternatively just use the ingame ``.addmap`` and ``.removemap`` commands. For example:
 ```
 .addmap de_cbble
 .removemap de_dust2
@@ -119,4 +117,8 @@ Add a new entry in ``addons/sourcemod/configs/pugsetup/chataliases.cfg``. For ex
 }
 ```
 
-Alternatively, just type this ingame: ``.addalias .gaben sm_ready`` (if you have admin permissions on the server)
+Alternatively, just type this ingame: ``.addalias .gaben sm_ready`` 
+
+### How do I add myself as an admin so I can use .addmap and .addalias?
+
+Check the [Sourcemod wiki](https://wiki.alliedmods.net/Adding_Admins_%28SourceMod%29). The easiest way is to use the [simple admins file](https://wiki.alliedmods.net/Adding_Admins_%28SourceMod%29#Simple_Admins).
