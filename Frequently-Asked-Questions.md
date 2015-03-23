@@ -102,6 +102,8 @@ There are 2 ways:
 - add the full workshop map file path to the maplist as described above (example: workshop/201811336/de_toscan)
 - specify a workshop collection id for the cvar ``sm_pugsetup_maplist`` and install either the [SteamWorks](https://forums.alliedmods.net/showthread.php?t=229556) extension or the [System2](https://forums.alliedmods.net/showthread.php?t=146019) extension, and that collection will be used as the maplist. Note: SteamWorks is preferred since System2 has a maximum output buffer size for the API request (4096 bytes) so large collections cannot be fetched when using System2.
 
+Remember, you can add normal (stock) maps to workshop collections too. You can find some of their pages in [this collection](http://steamcommunity.com/sharedfiles/filedetails/?id=295441962), and you could also find their workshop map ids in [this file](https://github.com/splewis/csgo-pug-setup/blob/master/data/pugsetup/cache.cfg). 
+
 ### How do I display what maps players voted for?
 This is a sourcemod setting with sourcemod's voting API, not anything specific to pugsetup.
 
