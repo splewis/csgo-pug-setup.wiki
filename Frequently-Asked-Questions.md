@@ -100,7 +100,7 @@ Alternatively just use the ingame ``.addmap`` and ``.removemap`` commands. For e
 
 There are 2 ways:
 - add the full workshop map file path to the maplist as described above (example: workshop/201811336/de_toscan)
-- specify a workshop collection id for the cvar ``sm_pugsetup_maplist`` and install either the [SteamWorks](https://forums.alliedmods.net/showthread.php?t=229556) extension, and that collection will be used as the maplist. 
+- specify a workshop collection id for the cvar ``sm_pugsetup_maplist`` and install the [SteamWorks](https://forums.alliedmods.net/showthread.php?t=229556) extension, and that collection will be used as the maplist. 
 
 Remember, you can add normal (stock) maps to workshop collections too. You can find some of their pages in [this collection](http://steamcommunity.com/sharedfiles/filedetails/?id=295441962), and you could also find their workshop map ids in [this file](https://github.com/splewis/csgo-pug-setup/blob/master/data/pugsetup/cache.cfg). 
 
