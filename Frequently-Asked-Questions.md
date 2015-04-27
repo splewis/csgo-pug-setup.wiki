@@ -106,11 +106,6 @@ There are 2 ways:
 
 Remember, you can add normal (stock) maps to workshop collections too. You can find some of their pages in [this collection](http://steamcommunity.com/sharedfiles/filedetails/?id=295441962), and you could also find their workshop map ids in [this file](https://github.com/splewis/csgo-pug-setup/blob/master/data/pugsetup/cache.cfg). 
 
-### How do I display what maps players voted for?
-This is a sourcemod setting with sourcemod's voting API, not anything specific to pugsetup.
-
-Inside cfg/sourcemod/sourcemod.cfg, change``sm_vote_progress_chat 0`` to ``sm_vote_progress_chat 1``.
-
 ### How do I add custom commands (like .gaben to ready up)?
 
 Add a new entry in ``addons/sourcemod/configs/pugsetup/chataliases.cfg``. For example:
@@ -122,6 +117,17 @@ Add a new entry in ``addons/sourcemod/configs/pugsetup/chataliases.cfg``. For ex
 ```
 
 Alternatively, just type this ingame: ``.addalias .gaben sm_ready`` 
+
+### How do I restrict players from using certain commands (like .setup?)
+
+Edit ``addons/sourcemod/configs/pugsetup/permissions.cfg``. For example, if you want to make .setup only usable by admins, change
+```
+	"sm_setup"		"all"
+```
+to
+```
+	"sm_setup"		"admin"
+```
 
 ### How do I add myself as an admin so I can use .addmap and .addalias?
 
