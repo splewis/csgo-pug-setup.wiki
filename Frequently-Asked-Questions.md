@@ -132,3 +132,24 @@ to
 ### How do I add myself as an admin so I can use .addmap and .addalias?
 
 Check the [Sourcemod wiki](https://wiki.alliedmods.net/Adding_Admins_%28SourceMod%29). The easiest way is to use the [simple admins file](https://wiki.alliedmods.net/Adding_Admins_%28SourceMod%29#Simple_Admins).
+
+### Is this plugin usable in a public server?
+
+Yes, though the default configuration is geared toward private servers that give the owner/users a great deal of control. In a public setting, you will generally need to change some settings to lock-down on what users can do.
+
+Cvars I suggesting setting (``cfg/sourcemod/pugsetup/pugsetup.cfg``):
+- ``sm_pugsetup_autosetup 1`` (makes it so users don't have to .setup to begin a pug)
+- ``sm_pugsetup_pausing_enabled 0`` (disables pausing)
+
+Permissions settings I suggest changing (``addons/sourcemod/configs/pugsetup/permissions.cfg``):
+- set sm_endgame to "admin"
+- set sm_forceend to "admin"
+
+Setup options I suggest changing: (``addons/sourcemod/configs/pugsetup/setupoptions.cfg``):
+- set teamtype's default to either random, or autobalanced (if using the rwsbalancer plugin)
+- set kniferound's default to 0
+
+Addon plugins I suggest using:
+- pugsetup_autokicker (kick players from joining when the pug is full)
+- pugsetup_rwsbalancer (if you want to use autobalanced teams)
+- pugsetup_teamlocker (to lock players into teams once the pug starts)
