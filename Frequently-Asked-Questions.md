@@ -151,3 +151,17 @@ Addon plugins I suggest using:
 - pugsetup_autokicker (kick players from joining when the pug is full)
 - pugsetup_rwsbalancer (if you want to use autobalanced teams)
 - pugsetup_teamlocker (to lock players into teams once the pug starts)
+
+### How can I enable/disable other plugins when a pug starts/ends?
+
+One way to enable some plugins is their enabled cvars. For example, [multi1v1](https://github.com/splewis/csgo-multi-1v1) provides the ``sm_multi1v1_enabled`` cvar, and [retakes](https://github.com/splewis/csgo-retakes) provides the ``sm_retakes_enabled`` cvar.
+
+So, you could leave retakes, multi1v1, and pugsetup all on one server. You could also then add the commands to disable the other 2 plugins in the warmup config (default: ``cfg/sourcemod/pugsetup/warmup.cfg``) by adding
+```
+sm_retakes_enabled 0
+sm_multi1v1_enabled 0
+```
+
+Then, whenever your done and want one of those plugins re-enabled, you can just set the value of the cvar yourself (e.g. ``rcon sm_retakes_enabled 1``). 
+
+You could also use a postgame config (set the cvar ``sm_pugsetup_postgame_cfg`` in ``cfg/sourcemod/pugsetup/pugsetup.cfg`` to a file you created) and set the enable-commands inside that file. For example, by adding ``sm_retakes_enabled 1`` into the file so your server automatically re-enables retakes when a pug finishes.
