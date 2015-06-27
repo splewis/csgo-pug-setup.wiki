@@ -165,3 +165,20 @@ sm_multi1v1_enabled 0
 Then, whenever your done and want one of those plugins re-enabled, you can just set the value of the cvar yourself (e.g. ``rcon sm_retakes_enabled 1``). 
 
 You could also use a postgame config (set the cvar ``sm_pugsetup_postgame_cfg`` in ``cfg/sourcemod/pugsetup/pugsetup.cfg`` to a file you created) and set the enable-commands inside that file. For example, by adding ``sm_retakes_enabled 1`` into the file so your server automatically re-enables retakes when a pug finishes.
+
+### How can I only allow certain users to use the .nades features in practicemode?
+
+You can require a sourcemod admin flag for these commands via the [overrides system](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)).
+
+For examples, to restrict viewing or adding grenades to players with the basic admin flag "b", add this to ``addons/sourcemod/configs/overrides.cfg``:
+
+```
+Overrides
+{
+	"sm_gotogrenade"	"b"
+	"sm_grenades"	"b"
+	"sm_savegrenade"	"b"
+}
+```
+
+Also see [how to add sourcemod admins](https://wiki.alliedmods.net/Adding_Admins_(SourceMod)) so you can give users that permission flag.
