@@ -168,9 +168,7 @@ You could also use a postgame config (set the cvar ``sm_pugsetup_postgame_cfg`` 
 
 ### How can I only allow certain users to use the .nades features in practicemode?
 
-You can require a sourcemod admin flag for these commands via the [overrides system](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)).
-
-For examples, to restrict viewing or adding grenades to players with the basic admin flag "b", add this to ``addons/sourcemod/configs/overrides.cfg``:
+coming soon...
 
 ```
 Overrides
