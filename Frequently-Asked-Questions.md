@@ -170,13 +170,5 @@ You could also use a postgame config (set the cvar ``sm_pugsetup_postgame_cfg`` 
 
 coming soon...
 
-```
-Overrides
-{
-	"sm_gotogrenade"	"b"
-	"sm_grenades"	"b"
-	"sm_savegrenade"	"b"
-}
-```
 
 Also see [how to add sourcemod admins](https://wiki.alliedmods.net/Adding_Admins_(SourceMod)) so you can give users that permission flag.
