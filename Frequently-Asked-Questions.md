@@ -168,7 +168,24 @@ You could also use a postgame config (set the cvar ``sm_pugsetup_postgame_cfg`` 
 
 ### How can I only allow certain users to use the .nades features in practicemode?
 
-coming soon...
+You can require a sourcemod admin flag for these commands via the overrides system.
 
+For examples, to restrict viewing or adding grenades to players with the basic admin flag "b", add this to ``addons/sourcemod/configs/overrides.cfg``:
+
+```
+Overrides
+{
+    "sm_gotogrenade"    "b"
+    "sm_grenades"   "b"
+    "sm_savegrenade"    "b"
+}
+```
 
 Also see [how to add sourcemod admins](https://wiki.alliedmods.net/Adding_Admins_(SourceMod)) so you can give users that permission flag.
+
+
+### How do I enable the use of aim_* maps during warmup periods?
+
+The plugin has a setup option named "Use aim map warmup" that can be turned on. When it is turned on, a random map from ``addons/sourcemod/configs/pugsetup/aim_maps.txt`` is chosen and the map is changed to it. After that, ``cfg/sourcemod/pugsetup/aim_warmup.cfg`` is executed.
+
+If you always want this feature used, consider changing the default setting for "aimwarmup" in ``addons/sourcemod/configs/pugsetup/setupoptions.cfg``.
