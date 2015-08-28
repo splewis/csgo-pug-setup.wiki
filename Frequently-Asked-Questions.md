@@ -138,6 +138,7 @@ Yes, though the default configuration is geared toward private servers that give
 Cvars I suggesting setting (``cfg/sourcemod/pugsetup/pugsetup.cfg``):
 - ``sm_pugsetup_autosetup 1`` (makes it so users don't have to .setup to begin a pug)
 - ``sm_pugsetup_pausing_enabled 0`` (disables pausing)
+- ``sm_pugsetup_force_defaults 1``
 
 Permissions settings I suggest changing (``addons/sourcemod/configs/pugsetup/permissions.cfg``):
 - set sm_endgame to "admin"
@@ -151,6 +152,29 @@ Addon plugins I suggest using:
 - pugsetup_autokicker (kick players from joining when the pug is full)
 - pugsetup_rwsbalancer (if you want to use autobalanced teams)
 - pugsetup_teamlocker (to lock players into teams once the pug starts)
+
+### Is this plugin usable for tournaments?
+
+Yes, though the default configuration is geared toward private servers that give the owner/users a great deal of control. Also consider using [WarMod](https://forums.alliedmods.net/showthread.php?t=225474), which is geared towards matches and has more match-related features.
+
+If you do use this, I'd recommend doing some things:
+
+Cvars I suggesting setting (``cfg/sourcemod/pugsetup/pugsetup.cfg``):
+- ``sm_pugsetup_autosetup 1`` (makes it so users don't have to .setup to begin a pug)
+- ``sm_pugsetup_randomize_maps 0``
+
+Permissions settings I suggest changing (``addons/sourcemod/configs/pugsetup/permissions.cfg``):
+- set sm_endgame to "admin"
+- set sm_forceend to "admin"
+
+Setup options I suggest changing: (``addons/sourcemod/configs/pugsetup/setupoptions.cfg``):
+- set teamtype's default to manual teams
+- set maptype's default to current map or veto for maps
+
+Addon plugins I suggest using:
+- pugsetup_autokicker (kick players from joining when the pug is full)
+- pugsetup_teamlocker (to lock players into teams once the pug starts)
+
 
 ### How can I enable/disable other plugins when a pug starts/ends?
 
