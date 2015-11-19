@@ -1,1 +1,0 @@
-##### [I'm new to CS:GO servers - how do I install this?](I'm new to CS:GO servers - how do I install this?)
