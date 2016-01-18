@@ -35,40 +35,6 @@ Note that you can just use another config (e.g. cevo.cfg, or esl5on5.cfg), but I
 
 There are thousands of server cvars in CS:GO, not every config sets every single one of them - therefore you should try to set only the ones you actually need to set. Keeping your live config small is in your best interest. 
 
-Furthermore, very few cvars are changed across leagues/pug systems. Here are some common variances:
-
-- ``mp_freezetime 12`` in Europe vs ``mp_freeztime 15`` elsewhere 
-
-
-- ``mp_round_restart_delay 5`` in Europe vs ``mp_round_restart_delay 7`` elsewhere 
-
-- 
-MR6 overtime 
-```
-mp_overtime_maxrounds 6
-mp_overtime_startmoney 10000
-```
-
-vs  MR10 overtime
-
-```
-mp_overtime_maxrounds 10
-mp_overtime_startmoney 16000
-```
-
-- Valve Matchmaking timers 
-```
-mp_roundtime_defuse 2
-mp_c4timer 45
-```
-
-vs (everything else) timers
-
-```
-mp_roundtime_defuse 1.75
-mp_c4timer 35
-```
-
 ### How do I make knife rounds taser+knife rounds?
 
 Edit ``cfg/sourcemod/pugsetup/knife.cfg`` and uncomment the following lines (remove the //): 
