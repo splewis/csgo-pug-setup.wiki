@@ -121,7 +121,7 @@ Addon plugins I suggest using:
 
 ### Is this plugin usable for tournaments?
 
-Yes, though the default configuration is geared toward private servers that give the owner/users a great deal of control. Also consider using [WarMod](https://forums.alliedmods.net/showthread.php?t=225474), which is geared towards matches and has more match-related features.
+Yes, though the default configuration is geared toward private servers that give the owner/users a great deal of control. Also consider using [WarMod](https://forums.alliedmods.net/showthread.php?t=225474) or [get5](https://github.com/splewis/get5), which are geared towards matches and has more match-related features.
 
 If you do use this, I'd recommend doing some things:
 
