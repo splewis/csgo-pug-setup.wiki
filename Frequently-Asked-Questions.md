@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 This page is meant for commonly asked questions that **aren't** answered in the [README](https://github.com/splewis/csgo-pug-setup/blob/master/README.md).
 
 It is intended for version 1.4.0 and later.
