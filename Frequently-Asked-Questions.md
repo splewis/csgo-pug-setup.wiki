@@ -173,4 +173,4 @@ fear not. It's okay. The SourceMod community will probably update the "gamedata"
 Once that is pushed to sourcemod, you can update it a few ways:
 - Restart your server twice. Sourcemod has [gamedata autoupdating](https://wiki.alliedmods.net/Gamedata_Updating_(SourceMod)) built in. Why twice? The first restart SM will load, then update its gamedata. But that takes a few seconds, so it won't be able to load it yet - so the 2nd restart will load the new gamedata. Sourcemod logs will tell you if your gamedata has been updated.
 - Copy the ``gamedata/sm-cstrike.games/game.csgo.txt`` file over. You probably shouldn't do this.
-- Fk it and download the most recent [sourcemod snapshot](https://www.sourcemod.net/downloads.php). Sometimes you *have* to do this if the breakages from the update are severe (i.e., can't be fixed solely with updating the gamedata).
+- Screw it and and download the most recent [sourcemod snapshot](https://www.sourcemod.net/downloads.php). Sometimes you *have* to do this if the breakages from the update are severe (i.e., can't be fixed solely with updating the gamedata).
