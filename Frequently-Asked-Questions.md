@@ -161,14 +161,16 @@ The plugin has a setup option named "Use aim map warmup" that can be turned on. 
 If you always want this feature used, consider changing the default setting for "aimwarmup" in ``addons/sourcemod/configs/pugsetup/setupoptions.cfg``.
 
 
-## Gamedata issues (aka HELP A CSGO UPDATE BROKE THE MOD!)
+## Issues after a CS:GO update (aka HELP A CSGO UPDATE BROKE THE MOD!)
+
+Sometimes a CS:GO update comes and breaks things. Usually it's just an issue of out of date "gamedata" that needs to be updated by the SourceMod community.
 
 If you get errors in your sourcemod error logs (which are under ``addons/sourcemod/logs``) that say things like:
 - ``Failed to locate function``
 
-fear not. It's okay. The sourcemod community will probably update the "gamedata" (how sourcemod finds the function its looking for) for CS:GO shortly. If you check the [sourcemod commits](https://github.com/alliedmodders/sourcemod/commits/master) you will likely see somebody update gamedata.
+fear not. It's okay. The SourceMod community will probably update the "gamedata" (how sourcemod finds the function its looking for) for CS:GO shortly. If you check the [sourcemod commits](https://github.com/alliedmodders/sourcemod/commits/master) you will likely see somebody update gamedata.
 
 Once that is pushed to sourcemod, you can update it a few ways:
 - Restart your server twice. Sourcemod has [gamedata autoupdating](https://wiki.alliedmods.net/Gamedata_Updating_(SourceMod)) built in. Why twice? The first restart SM will load, then update its gamedata. But that takes a few seconds, so it won't be able to load it yet - so the 2nd restart will load the new gamedata. Sourcemod logs will tell you if your gamedata has been updated.
 - Copy the ``gamedata/sm-cstrike.games/game.csgo.txt`` file over. You probably shouldn't do this.
-- Fk it and download the most recent [sourcemod snapshot](https://www.sourcemod.net/downloads.php). Sometimes you *have* to do this if the breakages from the update are severe.
+- Fk it and download the most recent [sourcemod snapshot](https://www.sourcemod.net/downloads.php). Sometimes you *have* to do this if the breakages from the update are severe (i.e., can't be fixed solely with updating the gamedata).
