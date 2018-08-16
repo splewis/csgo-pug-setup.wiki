@@ -154,26 +154,21 @@ Then, whenever your done and want one of those plugins re-enabled, you can just 
 
 You could also use a postgame config (set the cvar ``sm_pugsetup_postgame_cfg`` in ``cfg/sourcemod/pugsetup/pugsetup.cfg`` to a file you created) and set the enable-commands inside that file. For example, by adding ``sm_retakes_enabled 1`` into the file so your server automatically re-enables retakes when a pug finishes.
 
-### How can I only allow certain users to use the .nades features in practicemode?
-
-You can require a sourcemod admin flag for these commands via the overrides system.
-
-For examples, to restrict viewing or adding grenades to players with the basic admin flag "b", add this to ``addons/sourcemod/configs/overrides.cfg``:
-
-```
-Overrides
-{
-    "sm_gotogrenade"    "b"
-    "sm_grenades"   "b"
-    "sm_savegrenade"    "b"
-}
-```
-
-Also see [how to add sourcemod admins](https://wiki.alliedmods.net/Adding_Admins_(SourceMod)) so you can give users that permission flag.
-
-
 ### How do I enable the use of aim_* maps during warmup periods?
 
 The plugin has a setup option named "Use aim map warmup" that can be turned on. When it is turned on, a random map from ``addons/sourcemod/configs/pugsetup/aim_maps.txt`` is chosen and the map is changed to it. After that, ``cfg/sourcemod/pugsetup/aim_warmup.cfg`` is executed.
 
 If you always want this feature used, consider changing the default setting for "aimwarmup" in ``addons/sourcemod/configs/pugsetup/setupoptions.cfg``.
+
+
+## Gamedata issues (aka HELP A CSGO UPDATE BROKE THE MOD!)
+
+If you get errors in your sourcemod error logs (which are under ``addons/sourcemod/logs``) that say things like:
+- ``Failed to locate function``
+
+fear not. It's okay. The sourcemod community will probably update the "gamedata" (how sourcemod finds the function its looking for) for CS:GO shortly. If you check the [sourcemod commits](https://github.com/alliedmodders/sourcemod/commits/master) you will likely see somebody update gamedata.
+
+Once that is pushed to sourcemod, you can update it a few ways:
+- Restart your server twice. Sourcemod has [gamedata autoupdating](https://wiki.alliedmods.net/Gamedata_Updating_(SourceMod)) built in. Why twice? The first restart SM will load, then update its gamedata. But that takes a few seconds, so it won't be able to load it yet - so the 2nd restart will load the new gamedata. Sourcemod logs will tell you if your gamedata has been updated.
+- Copy the ``gamedata/sm-cstrike.games/game.csgo.txt`` file over. You probably shouldn't do this.
+- Fk it and download the most recent [sourcemod snapshot](https://www.sourcemod.net/downloads.php). Sometimes you *have* to do this if the breakages from the update are severe.
